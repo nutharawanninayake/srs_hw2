@@ -1,0 +1,97 @@
+Numeric columns
+
+Numeric Column: 
+  Mean:  6421.5
+  Median: 6421.5
+  Mode:   0.0
+
+Numeric Column: age
+  Mean:  27.05
+  Median: 26.0
+  Mode:   24.0
+
+Numeric Column: player_height
+  Mean:  200.56
+  Median: 200.66
+  Mode:   205.74
+
+Numeric Column: player_weight
+  Mean:  100.26
+  Median: 99.79
+  Mode:   99.79
+
+Numeric Column: gp
+  Mean:  51.15
+  Median: 57.0
+  Mode:   82.0
+
+Numeric Column: pts
+  Mean:  8.21
+  Median: 6.7
+  Mode:   2.0
+
+Numeric Column: reb
+  Mean:  3.56
+  Median: 3.0
+  Mode:   2.0
+
+Numeric Column: ast
+  Mean:  1.82
+  Median: 1.2
+  Mode:   0.3
+
+Numeric Column: net_rating
+  Mean:  -2.23
+  Median: -1.3
+  Mode:   -0.3
+
+Numeric Column: oreb_pct
+  Mean:  0.05
+  Median: 0.04
+  Mode:   0.0
+
+Numeric Column: dreb_pct
+  Mean:  0.14
+  Median: 0.13
+  Mode:   0.0
+
+Numeric Column: usg_pct
+  Mean:  0.18
+  Median: 0.18
+  Mode:   0.18
+
+Numeric Column: ts_pct
+  Mean:  0.51
+  Median: 0.53
+  Mode:   0.0
+
+Numeric Column: ast_pct
+  Mean:  0.13
+  Median: 0.1
+  Mode:   0.0
+
+Non-numeric columns
+
+Column: player_name
+  Unique values: 2551
+
+Column: team_abbreviation
+  Unique values: 36
+
+Column: college
+  Unique values: 354
+
+Column: country
+  Unique values: 82
+
+Column: draft_year
+  Unique values: 48
+
+Column: draft_round
+  Unique values: 9
+
+Column: draft_number
+  Unique values: 76
+
+Column: season
+  Unique values: 27
